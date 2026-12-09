@@ -21,7 +21,7 @@ The projects explore the application of robotics, CAD modelling, motion simulati
 - Project report.
 - Screenshots of the model and simulation.
 
-**Motion Simulation Video:** [Watch the robotic arm animation](PASTE_GOOGLE_DRIVE_LINK_HERE)
+**Motion Simulation Video:** [Watch the robotic arm animation]  - https://drive.google.com/file/d/1FhcFsJZ_LnUD8xVhiojZJzbDiy_wrQ8D/view?usp=sharing
 
 ### Task 3 – PLC-Based Colour Sorting Conveyor System
 
